@@ -343,5 +343,80 @@ const vocabLists = {
                 { french: "sauver", english: "to save" }
             ]
         }
+    },'laSocieteEnEvolution': {
+        name: "La Société en Évolution",
+        categories: {
+            en_mouvement: [
+                { french: "en mouvement", english: "in motion" },
+                { french: "l'assimilation", english: "assimilation" },
+                { french: "un but", english: "a goal" },
+                { french: "une cause", english: "a cause" },
+                { french: "le développement", english: "development" },
+                { french: "la diversité", english: "diversity" },
+                { french: "un(e) émigré(e)", english: "an emigrant (m/f)" },
+                { french: "une frontière", english: "a border" },
+                { french: "l'humanité", english: "humankind" },
+                { french: "l'immigration", english: "immigration" },
+                { french: "un(e) immigré(e)", english: "an immigrant (m/f)" },
+                { french: "l'intégration", english: "integration" },
+                { french: "une langue maternelle", english: "a native language" },
+                { french: "une langue officielle", english: "an official language" },
+                { french: "le luxe", english: "luxury" },
+                { french: "la mondialisation", english: "globalization" },
+                { french: "la natalité", english: "the birthrate" },
+                { french: "le patrimoine culturel", english: "cultural heritage" },
+                { french: "les principes", english: "the principles" },
+                { french: "aller de l'avant", english: "to forge ahead" },
+                { french: "s'améliorer", english: "to better oneself" },
+                { french: "attirer", english: "to attract" },
+                { french: "augmenter", english: "to grow; to raise; to increase" },
+                { french: "baisser", english: "to lower; to decrease" },
+                { french: "deviner", english: "to guess" },
+                { french: "prédire", english: "to predict" },
+                { french: "exclu(e)", english: "excluded (m/f)" },
+                { french: "conformiste", english: "conformist" },
+                { french: "non-conformiste", english: "nonconformist" },
+                { french: "polyglotte", english: "multilingual" },
+                { french: "prévu(e)", english: "foreseen (m/f)" },
+                { french: "seul(e)", english: "alone (m/f)" }
+            ],
+            les_problemes_et_les_solutions: [
+                { french: "les problèmes et les solutions", english: "problems and solutions" },
+                { french: "le chaos", english: "chaos" },
+                { french: "la compréhension", english: "understanding" },
+                { french: "le courage", english: "courage" },
+                { french: "un dialogue", english: "a dialogue" },
+                { french: "une incertitude", english: "uncertainty" },
+                { french: "l'instabilité", english: "instability" },
+                { french: "la maltraitance", english: "abuse" },
+                { french: "un niveau de vie", english: "a standard of living" },
+                { french: "une polémique", english: "a controversy" },
+                { french: "la surpopulation", english: "overpopulation" },
+                { french: "un travail manuel", english: "manual labor" },
+                { french: "une valeur", english: "a value" },
+                { french: "un vœu", english: "a wish" },
+                { french: "avoir le mal du pays", english: "to be homesick" },
+                { french: "faire sans", english: "to do without" },
+                { french: "faire un effort", english: "to make an effort" },
+                { french: "lutter", english: "to fight; to struggle" },
+                { french: "dû à", english: "due to (m)" },
+                { french: "due à", english: "due to (f)" },
+                { french: "surpeuplé(e)", english: "overpopulated (m/f)" }
+            ],
+            les_changements: [
+                { french: "les changements", english: "changes" },
+                { french: "s'adapter", english: "to adapt" },
+                { french: "appartenir (à)", english: "to belong (to)" },
+                { french: "dire au revoir", english: "to say goodbye" },
+                { french: "s'enrichir", english: "to become rich" },
+                { french: "s'établir", english: "to settle" },
+                { french: "manquer à", english: "to miss" },
+                { french: "parvenir à", english: "to attain; to achieve" },
+                { french: "projeter", english: "to plan" },
+                { french: "quitter", english: "to leave behind" },
+                { french: "réaliser (un rêve)", english: "to fulfill (a dream)" },
+                { french: "rejeter", english: "to reject" }
+            ]
+        }
     }
 };
